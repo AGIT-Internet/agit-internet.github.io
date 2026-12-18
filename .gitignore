@@ -3,3 +3,10 @@
 /.hugo_build.lock
 /.DS_Store
 /Thumbs.db
+
+# Obsidian 本地配置与草稿模板
+.obsidian/
+.trash/
+_templates/
+
+# 由 Obsidian Sync 维护
